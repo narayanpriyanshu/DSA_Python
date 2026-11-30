@@ -3,7 +3,7 @@ prime_number=23
 class HashTable:
     def __init__(self,size):
         self.data_map=[None]*size
-
+    
     def __hash(self,key):
         my_hash=0
         for letter in key:
