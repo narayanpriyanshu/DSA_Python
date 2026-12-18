@@ -8,7 +8,8 @@ def group_anagrams(strings):
     return (list(table.values()))
 
     
-    
+
+
     #                ✏️  WRITE YOUR CODE HERE ✏️
     # +=========================================================+
     # | Description:                                            |

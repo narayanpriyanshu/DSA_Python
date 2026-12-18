@@ -7,7 +7,7 @@ def two_sum(nums, target):
         if key not in table:
             table[key]=[]
         table[key].append(i)
-
+    
         
     #                ✏️  WRITE YOUR CODE HERE ✏️
     # +=========================================================+
